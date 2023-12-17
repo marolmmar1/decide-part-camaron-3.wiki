@@ -17,6 +17,7 @@
 ### Índice de contenidos de la wiki:
 
 > [Diario del Equipo](https://github.com/marolmmar1/decide-part-camaron-3/wiki/Diario-del-Equipo)
+> [Documento del proyecto](https://github.com/marolmmar1/decide-part-camaron-3/wiki/Documento-del-proyecto)
 
 ## Enlaces de interés:
 * [Repositorio de código](https://github.com/marolmmar1/decide-part-camaron-3)
