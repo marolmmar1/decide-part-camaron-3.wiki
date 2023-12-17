@@ -28,39 +28,39 @@
     * Acuerdo 2023-01-02: Elección de incrementos
 
 ## ACTA 2023-02
-Asistentes: TODOS
-Fecha: 06/11/2023
-Acuerdos tomados:
-Acuerdo 2023-02-01: repartir tareas y redacción de formulario de inscripción de los integrantes de cada grupo al formulario
+* Asistentes: TODOS
+* Fecha: 06/11/2023
+* Acuerdos tomados:
+    * Acuerdo 2023-02-01: repartir tareas y redacción de formulario de inscripción de los integrantes de cada grupo al formulario
 
 ## ACTA 2023-03
-Asistentes: Ismael y Marcos
-Fecha: 28/11/2022
-Acuerdos tomados:
-Acuerdo 2023-03-01: Configuración de CODACY.
+* Asistentes: Ismael y Marcos
+* Fecha: 28/11/2022
+* Acuerdos tomados:
+   * Acuerdo 2023-03-01: Configuración de CODACY.
 
 ## ACTA 2023-04
-Asistentes: FERNANDO(Jefe del grupo camaron-2) + MARIO
-Fecha: 30/11/2023
-Acuerdos tomados:
-Acuerdo 2023-04-01: Estrategia de resolución de conflictos
-Acuerdo 2023-04-02: Avance de los incrementos por los 2 equipos
+* Asistentes: FERNANDO(Jefe del grupo camaron-2) + MARIO
+* Fecha: 30/11/2023
+* Acuerdos tomados:
+    * Acuerdo 2023-04-01: Estrategia de resolución de conflictos
+    * Acuerdo 2023-04-02: Avance de los incrementos por los 2 equipos
 
 ## ACTA 2023-05
-Asistentes: TODOS
-Fecha: 30/11/2023
-Acuerdos tomados:
-Acuerdo 2022-05-01: Definición de la política de incidencias.
-Acuerdo 2022-05-02: Definición de la política de commits.
+* Asistentes: TODOS
+* Fecha: 30/11/2023
+* Acuerdos tomados:
+    * Acuerdo 2022-05-01: Definición de la política de incidencias.
+    * Acuerdo 2022-05-02: Definición de la política de commits.
 
 ## ACTA 2023-06
-Asistentes: Ismael y Mario
-Fecha: 10/12/2023
-Acuerdos tomados:
-Acuerdo 2023-06-01: Hacer el despliegue Docker y Vagrant 16/12/2023 a las 23:00.
+* Asistentes: Ismael y Mario
+* Fecha: 10/12/2023
+* Acuerdos tomados:
+    * Acuerdo 2023-06-01: Hacer el despliegue Docker y Vagrant 16/12/2023 a las 23:00.
 
 ## ACTA 2023-07
-Asistentes: TODOS
-Fecha: 17/12/2023
-Acuerdos tomados:
-Acuerdo 2023-07-01: Acuerdo para defensa y cierre
+* Asistentes: TODOS
+* Fecha: 17/12/2023
+* Acuerdos tomados:
+    * Acuerdo 2023-07-01: Acuerdo para defensa y cierre
