@@ -1,1 +1,1 @@
-Welcome to the decide-part-camaron-3 wiki!
+Bienvenido a la wiki de decide-part-camaron-3.
