@@ -3,10 +3,13 @@
 * Curso escolar: 2023/2024
 * Asignatura: Evolución y Gestión de la Configuración (EGC)
 
+## Miembros del equipo y su implicación
 
 | Miembro| Implicación|
 |-------------------|-------------|
-| Animal Crossing   | Nintendo    | 
-| Persona 5         | Atlus       | 
-| Final Fantasy VII | Square Enix |
-| Fortnite          | Epic Games  | 
+| [Domínguez-Adame Ruiz, Alberto](https://github.com/albdomrui20)   | 10| 
+| [Herrera Ramírez, Ismael](https://github.com/IsmaelHerrera2000)       | 10| 
+| [Izquierdo Lavado, Mario](https://github.com/marizqlav) | 10 |
+| [Merino Palma, Alejandro José](https://github.com/alemerpal)          | 10  | 
+| [Olmedo Marín, Marcos](https://github.com/marolmmar1)         | 10  | 
+| [Tomás Vela, Elena](https://github.com/ElenaTomasVela)          | 10  | 
