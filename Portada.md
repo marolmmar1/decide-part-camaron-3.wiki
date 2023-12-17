@@ -13,3 +13,8 @@
 | [Merino Palma, Alejandro José](https://github.com/alemerpal)          | 10  | 
 | [Olmedo Marín, Marcos](https://github.com/marolmmar1)         | 10  | 
 | [Tomás Vela, Elena](https://github.com/ElenaTomasVela)          | 10  | 
+
+## Enlaces de interés:
+* [Repositorio de código](https://github.com/marolmmar1/decide-part-camaron-3)
+* [Sistema desplegado](https://example.com/)
+* [Repositorio de código decide-part-camaron](https://github.com/adrrf/decide-part-camaron)
