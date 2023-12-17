@@ -2,7 +2,7 @@
 * Grupo 3, Mañana
 * Curso escolar: 2023/2024
 * Asignatura: Evolución y Gestión de la Configuración (EGC)
-## Miembros del grupo (en orden alfabético según apellido):
+## Miembros del grupo:
 * [Domínguez-Adame Ruiz, Alberto](https://github.com/albdomrui20)
 * [Herrera Ramírez, Ismael](https://github.com/IsmaelHerrera2000)
 * [Izquierdo Lavado, Mario](https://github.com/marizqlav)
