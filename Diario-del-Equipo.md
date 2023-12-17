@@ -117,11 +117,51 @@ Tipos de commits:
 
 Además de seguir la política de commits seguiremos las 7 normas de buenos commits:
 
-    1. Separe el asunto del cuerpo con una línea en blanco
-    1. Limite la línea de asunto a 50 caracteres 
-    1. Poner en mayúscula la línea de asunto 
-    1. No termine la línea de asunto con un punto 
-    1. Use el estado de ánimo imperativo en la línea de asunto 
-    1. Envuelva el cuerpo en 72 caracteres 
-    1. Usa el cuerpo para explicar qué y por qué vs. cómo
+1. Separe el asunto del cuerpo con una línea en blanco
+1. Limite la línea de asunto a 50 caracteres 
+1. Poner en mayúscula la línea de asunto 
+1. No termine la línea de asunto con un punto 
+1. Use el estado de ánimo imperativo en la línea de asunto 
+1. Envuelva el cuerpo en 72 caracteres 
+1. Usa el cuerpo para explicar qué y por qué vs. cómo
 
+## Política de ramas
+
+Cada feature tendrá asignada su propia rama derivada de develop. Para las features que compartan funcionalidades(tipos de votaciones), se crearán diferentes ramas para cada una.
+Una vez terminada la issue, antes de hacer pull request, se hará merge en la rama de la feature con develop. Todos los conflictos han de ser tratados en la rama de la issue. Una vez resuelto, se procede a hacer pull request.
+Para aceptar una pull request hacia la rama develop hecha por una persona, otro desarrollador debe aprobar los cambios hechos. Solo cuando se compruebe que los cambios son funcionales deberán aceptarse. 
+
+### Cómo arreglar bugs en producción
+
+Cuando se detecte un bug en una release publicada, se llevará la rama main dónde está ese tag a una rama “hotfixes” una vez que se arreglen los errores, se volverá a llevar a través de un merge tanto a main como a develop:
+Merge a main para hacer una nueva release. La versión será actualizada sumando 1 al campo de bugfixes. Por ejemplo, la release 0.1.0 pasará a ser 0.1.1
+Merge a develop para que los cambios se guarden para la siguiente release.
+
+## Releases
+La estrategia de ramas seguida es la de GitFlow y consta de dos ramas por defecto:”master”, “develop” y “develop-merge-total”.
+
+La rama “master” solo será actualizada cuando se tenga una versión lista para producción tras un Sprint. Las ramas que podrán actualizar la “master” serán únicamente “release” y “hotfix”.
+
+
+La rama “develop” será actualizada por los desarrolladores desde la familia de ramas “feature” una vez se tenga una funcionalidad totalmente implementada y revisada. Además, en caso de encontrar algún fallo o se quiera realizar una modificación de la funcionalidad que se acaba de actualizar en “develop”; el cambio será realizado desde la rama “feature” correspondiente a esa funcionalidad.
+
+En cuanto a los documentos, la ruta en la cual se añadirán todos los documentos desarrollados será “doc”. Todos los documentos serán añadidos directamente a la rama “develop-merge-total” cuando se tenga la versión final de todos los documentos en el Sprint. 
+
+## Política de versionado
+Para la política de versiones vamos usar [Semantic Versioning](https://semver.org/)
+Aunque el proyecto ya estaba creado, debido a que no encontramos ninguna versión de referencia pensamos en empezar desde 1.0.0 cuando incluimos todos los miembros del grupo en el proyecto.
+
+* X (Mayor): Aumenta cuando se realizan cambios incompatibles con versiones anteriores o grandes modificaciones que pueden afectar significativamente la funcionalidad existente.
+
+* Y (Menor): Aumenta cuando se agregan nuevas características de una manera compatible con versiones anteriores. También se incrementa si se realizan mejoras significativas.
+
+* Z (Parche): Aumenta para correcciones de errores menores o cambios que son totalmente compatibles con versiones anteriores.
+
+
+
+Un ejemplo de aplicación de versiones según Semantic Versioning sería:
+
+	    1.0.0: Primera versión estable del proyecto
+	    1.1.0: Se añaden nuevas características o mejoras que son compatibles con la versión 1.0.0.
+	    1.1.1: Corrección de errores menores en la versión 1.1.0.
+	    2.0.0: Se realizan cambios incompatibles con versiones anteriores, lo que significa que es posible que algunas funcionalidades existentes no sean compatibles con esta versión.
