@@ -13,7 +13,7 @@
 | [Merino Palma, Alejandro José](https://github.com/alemerpal)          |  60| 21| 498 | 6 | 7| Votaciones por preferencia| 
 | [Olmedo Marín, Marcos](https://github.com/marolmmar1)         |  60| 31| 773 | 5 | 5| Exportación de los resultados de las votaciones a csv. Exportación del censo de una votación a csv| 
 | [Tomás Vela, Elena](https://github.com/ElenaTomasVela)          |  60| 22| 393 | 6 | 3| Visualizador de estadísticas de una votación cerrada| 
-| **TOTAL**         |  360 | 206 | 3981| tTests | 42 |Decide con ampliaciones en tipos de votación y visualizado de resultados | 
+| **TOTAL**         |  360 | 206 | 3981| 44| 42 |Decide con ampliaciones en tipos de votación y visualizado de resultados | 
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
 
