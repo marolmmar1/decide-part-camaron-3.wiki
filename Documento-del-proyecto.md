@@ -8,7 +8,7 @@
 | Miembro del equipo| Horas| Commits | LoC | Tests | Issues | Incremento |
 |-------------------|-------------|-------------------|-------------|-------------------|-------------|-------------------|
 | [Domínguez-Adame Ruiz, Alberto](https://github.com/albdomrui20)   |  60| Commits | LoC | Tests | Issues | Varias preguntas en la misma votación. Interfaz de varias preguntas en la misma votación.|
-| [Herrera Ramírez, Ismael](https://github.com/IsmaelHerrera2000)       |  60| Commits | LoC | 8 | Issues | Implementación del nuevo tipo de votación jerárquico. Roles en el censo para votación jerárquica|
+| [Herrera Ramírez, Ismael](https://github.com/IsmaelHerrera2000)       |  60| Commits | LoC | 8 | 9| Implementación del nuevo tipo de votación jerárquico. Roles en el censo para votación jerárquica|
 | [Izquierdo Lavado, Mario](https://github.com/marizqlav) |  60| Commits | LoC | 13 | 7| Checkbox de Si/No para una Votación. Checkbox de una tercera opción para una Votación. Interfaz de filtro de tipo de votación|
 | [Merino Palma, Alejandro José](https://github.com/alemerpal)          |  60| Commits | LoC | Tests | Issues | Votaciones por preferencia| 
 | [Olmedo Marín, Marcos](https://github.com/marolmmar1)         |  60| Commits | LoC | Tests | Issues | Exportación de los resultados de las votaciones a csv. Exportación del censo de una votación a csv| 
