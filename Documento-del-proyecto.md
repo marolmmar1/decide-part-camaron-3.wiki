@@ -246,7 +246,58 @@ Para ejecutar sólo los test de un módulo:
 Para la realización y organización local del código, utilizaremos Visual Studio Code, el cuál es un editor de código fuente desarrollado por Microsoft. Es software libre y multiplataforma, está disponible para Windows, GNU/Linux y macOS. VS Code tiene una buena integración con Git, cuenta con soporte para depuración de código, y dispone de un sinnúmero de extensiones, que básicamente te da la posibilidad de escribir y ejecutar código en cualquier lenguaje de programación. En este proyecto, trabajaremos sobre Django, cuya versión que usaremos es la 4.0. Django es un framework web de alto nivel que permite el desarrollo rápido de sitios web seguros y mantenibles. Desarrollado por programadores experimentados, Django se encarga de gran parte de las complicaciones del desarrollo web, por lo que podemos concentrarnos en escribir nuestra aplicación sin necesidad de reinventar la rueda. Es gratuito y de código abierto, tiene una comunidad próspera y activa, una gran documentación y muchas opciones de soporte gratuito y de pago. Para la realización de casos de pruebas, concretamente de vistas, utilizaremos una herramienta llamada selenium, la cual es un entorno de pruebas de software para aplicaciones basadas en la web. Selenium provee una herramienta de grabar/reproducir para crear pruebas sin usar un lenguaje de scripting para pruebas (Selenium IDE). También se instala desde el requirements.txt, pero para esta herramienta en particular necesitamos instalar una cosa más, Chromium, el cual es una versión de código abierto de Google Chrome, pero sin todos los códecs exclusivos y otros elementos con los que Google pretende diferenciar Chrome de otros navegadores. Así pues, Chrome es la suma de Chromium y una serie de plugins propietarios, un mantenimiento dedicado, y opciones diseñadas por los desarrolladores de Google para hacerlo único. Para instalarlo, usaremos el siguiente comando: sudo apt install chromium-browser chromium-chromedriver
 
 
+## Ejercicio de propuesta de cambio
+
+Se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto.
+
+Añadir una casilla llamada voto en blanco, que no limite la cantidad de opciones en una votación y que se llame voto en blanco.
+
+1. Se presentará una propuesta de cambio para añadir una casilla llamada voto en blanco, que no limite la cantidad de opciones en una votación. El proceso, en pasos generales, es el siguiente:
+1. Se creará una issue, asignándole en este caso el tag de enhancement, y un encargado.
+1. Desde la rama de develop, se creará una rama con un nombre breve de la característica ("enhancement: Añadir voto en blanco"), junto con una descripción detallando los requisitos de este cambio.
+1. Tras eso, se accederá desde el entorno de desarrollo individual del desarrollador y hará los cambios pertinentes. Añadiendo dichos cambios al repositorio mediante commits que sigan las políticas establecidas del grupo.
+1. Se subirán los cambios y se creará una PR desde esa rama a develop, y se asignan a los revisores.
+Los revisores deberán de dar el visto bueno (al menos uno), y las actions deberán de ejecutarse correctamente.
+1. Si todo fue correcto, se aceptará la PR a develop.
+1. Sino, se rechazara la pull request y se le comunicará al desarrollador los cambios necesarios en los comentarios de la issue.
 
 
+La issue se crea a partir de una plantilla por defecto, en la que describimos el cambio a realizar, el comportamiento que ocurre, el que debería de hacer después, y finalmente los módulos que afecta.
+
+En este caso particular, el desarrollador deberá de ejecutar, desde el punto 3 hasta el 4 una serie de comandos para crear la rama:
+```console
+git pull --rebase origin develop # Desde develop local 
+git checkout -b escanio
+./manage.py flush && ./manage.py makemigrations && ./manage.py migrate && ./manage.py createsuperuser && ./manage.py runserver
+```
+En caso que haya problemas con el sistema instalado por la propia base de datos, se deberán de ejecutar los comandos SQL descritos antes.
+
+Abrir el entorno de trabajo y hacer los cambios
+```console
+./manage.py test voting #Ya que este cambio actua sobre voting, debería de correr correctamente.
+
+git add . && git commit -s && git push origin escanio
+```
+
+El formato del commit está establecido por la misma filosofía que la de git-flow:
+
+> (feat|test|style|...)[()]: <Descripción>
+
+## Conclusiones y trabajo futuro
+
+Se enuncian algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega.
+
+Para cerrar el documento de nuestro grupo, decir que el desarrollo de decide-part-camaron-3 ha sido un trabajo bastante duro.
+
+Decimos esto no únicamente por el proyecto, también porque casi todos los integrantes del grupo optamos por la opción colaborativa en las jornadas, la cual resta mucho tiempo tanto para este cometido como para los de otras asignaturas. Además, tenemos que contar con que el hecho de que estemos en un subgrupo de un trabajo tipo “part”, añade un factor de dificultad en cuanto a la integración continua se refiere. No se trata únicamente de la integración entre los propios compañeros, ha sido clave durante todas estas semanas mantener un contacto activo con las otras dos partes del proyecto decide, con todo lo que eso conlleva: toma de decisiones, reuniones, fechas previas a los milestones, resolución de incidencias que derivan de incrementos ajenos (y propios), etcétera.
+
+* Derivado de esto, el grupo ha recogido una serie de lecciones aprendidas:
+Hemos aprendido la importancia que tiene la integración continua en un proyecto software. Es clave para que el trabajo avance a buen ritmo. Los mayores problemas que hemos encontrado han sido provocados por issues de otros grupos, sin embargo, estos errores podrían haber sido mucho más críticos sin las anteriormente mencionadas reuniones y comunicaciones.
+* La importancia de la limpieza del código, gracias a los análisis que nos ha ido generando la herramienta Codacy. Ha sido común a lo largo del desarrollo realizar commits (antes de aceptar las pull request) para la corrección de code smells y similares.
+* La gestión de equipos. Es fundamental tener un buen ambiente de trabajo (y un grupo de gente comprometida con el resto) y respeto mutuo entre los integrantes, tanto en nuestro subequipo como con los demás.
+
+En la pregunta de propuestas para los proyectos futuros, al grupo se le ha ocurrido lo siguiente:
+* Una interfaz de usuario para el administrador.
+* Almacenar en el sistema el instante en el que un voto se envía para poder hacer un estudio estadístico de los intervalos de tiempo más concurridos durante el periodo de votación.
 
 
